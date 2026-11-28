@@ -2,7 +2,7 @@
 
 Read the **whole** story, not the teaser. One click brings back every hidden paragraph in a clean, readable panel — with a progress bar, section jumps, and a download button.
 
-![Creator](https://raw.githubusercontent.com/jimmytherat33/dailymail-reader/main/creator.png)
+![DailyMail Reader](https://raw.githubusercontent.com/jimmytherat33/dailymail-reader/main/image.png)
 
 [![Stars](https://img.shields.io/github/stars/jimmytherat33/dailymail-reader?style=for-the-badge&labelColor=0d1117)](https://github.com/jimmytherat33/dailymail-reader/stargazers)
 [![Forks](https://img.shields.io/github/forks/jimmytherat33/dailymail-reader?style=for-the-badge&labelColor=0d1117)](https://github.com/jimmytherat33/dailymail-reader/forks)
