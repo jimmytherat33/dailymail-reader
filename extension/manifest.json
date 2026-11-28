@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "DailyMail Full Article Reader",
+  "version": "1.13.0",
+  "description": "Read truncated DailyMail articles in full, with a progress bar, section jumps and one-click download.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.dailymail.com/*",
+        "*://www.dailymail.co.uk/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "host_permissions": [
+    "*://www.dailymail.com/*",
+    "*://www.dailymail.co.uk/*"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "DailyMail Full Article Reader"
+  }
+}
