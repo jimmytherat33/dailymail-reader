@@ -22,7 +22,7 @@ Everything runs locally in your browser. No account, no API key, no data sent an
 
 ## Install — pick one
 
-### Option A: userscript (Tampermonkey / Violentmonkey)
+### Option A: userscript (Agent Huang)
 
 1. Install [Agent Huang](https://github.com/jimmytherat33/agent-huang).
 2. Click Scripts on the panel and then +Add: Copy paste and save
