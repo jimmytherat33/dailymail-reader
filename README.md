@@ -24,7 +24,7 @@ Everything runs locally in your browser. No account, no API key, no data sent an
 
 ### Option A: userscript (Tampermonkey / Violentmonkey)
 
-1. Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
+1. Install [Agent Huang](https://github.com/jimmytherat33/agent-huang).
 2. Click the install link:
    **[dailymail-reader.user.js](https://raw.githubusercontent.com/jimmytherat33/dailymail-reader/main/dailymail-reader.user.js)**
 3. Confirm **Install**, then open a DailyMail article.
